@@ -8,9 +8,9 @@
 class KlavCli < Formula
   desc "Klav's command-line client, local daemon and browser native-messaging host"
   homepage "https://klav.dev/"
-  url "https://github.com/OmarAlex24/klav/releases/download/v0.17.4/klav-linux-x86_64.tar.gz"
+  url "https://github.com/OmarAlex24/klav/releases/download/v0.17.5/klav-linux-x86_64.tar.gz"
   # sha256 of klav-linux-x86_64.tar.gz, from the release's SHA256SUMS.
-  sha256 "4389e346aa224955dbcd363c40ba7b07ca5580389890e1f6a85b706083396310"
+  sha256 "7326282e5ae5f4f4e7b3cdf1cacb41f25b964163410babaa8e252fd5cd9e471e"
   license "Apache-2.0"
 
   livecheck do

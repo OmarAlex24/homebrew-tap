@@ -2,9 +2,9 @@
 # (deploy/homebrew/README.md; ADR 0048 §5.3). Each release bumps `version`
 # and `sha256`; a 0000… placeholder makes the download fail.
 cask "klav" do
-  version "0.17.4"
+  version "0.17.5"
   # sha256 of Klav.dmg, from the release's SHA256SUMS.
-  sha256 "de243b8b32ec1004d4dae8fb1c958d23e4a36dc66187fa4ed69c530c002015c6"
+  sha256 "edbe5dfb30a7e4a66fcb7a64f97426eb97569c12a457cfeb8e5ba8ccc522299f"
 
   url "https://github.com/OmarAlex24/klav/releases/download/v#{version}/Klav.dmg"
   name "Klav"
