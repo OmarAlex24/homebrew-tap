@@ -7,9 +7,9 @@ class KlavServer < Formula
   homepage "https://klav.dev/"
   # The tag's source: what macOS builds, since a prebuilt binary would be
   # unsigned and quarantined there (docs/releasing.md §1).
-  url "https://github.com/OmarAlex24/klav/archive/refs/tags/v0.17.5.tar.gz"
+  url "https://github.com/OmarAlex24/klav/archive/refs/tags/v0.17.7.tar.gz"
   # sha256 of that archive (README.md, "Each release").
-  sha256 "38578c311789bc7473c11107b38173d4dfe7045b9ef36fb7db4eeea905a2fa78"
+  sha256 "6faa6eb8b895f0ed173c03752b08d72eed953531d3f62aeab12146e50cebd4e7"
   license "AGPL-3.0-only"
 
   livecheck do
@@ -27,9 +27,9 @@ class KlavServer < Formula
     depends_on arch: :x86_64
 
     resource "prebuilt" do
-      url "https://github.com/OmarAlex24/klav/releases/download/v0.17.5/klav-server-linux-x86_64.tar.gz"
+      url "https://github.com/OmarAlex24/klav/releases/download/v0.17.7/klav-server-linux-x86_64.tar.gz"
       # sha256 of klav-server-linux-x86_64.tar.gz, from the release's SHA256SUMS.
-      sha256 "2b932dab94c1a389dd95036de3006a171f5a818b51d743685b1cf77d7d067ebc"
+      sha256 "9ea8ab0a99457b4cf080b18ca34896aaf2b175edd879d0e2842e6bb2a8bbea1d"
     end
   end
 
